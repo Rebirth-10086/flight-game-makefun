@@ -1,0 +1,15 @@
+/* LANTERN POST page shell: the game is one canvas, letterboxed on a night sea. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #0a1428; }
+body {
+  display: grid; place-items: center; min-height: 100vh; padding: 16px;
+  background: radial-gradient(1200px 600px at 50% 0%, #1b2c52 0%, #0a1428 60%, #060d1d 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { width: min(1280px, 96vw); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,190,90,.25);
+  background: #123; cursor: crosshair;
+}
+#hint { margin: 10px 2px 0; color: #9fb4d8; font-size: 14px; letter-spacing: .04em; text-align: center; }
